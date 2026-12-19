@@ -107,8 +107,6 @@ code, kbd, pre { font-family: var(--mono); }
 .pill-small { padding: 8px 16px; font-size: 14px; }
 .pill-big { padding: 15px 26px; font-size: 17px; }
 .pill-big svg { width: 19px; height: 19px; }
-.pill small { font-weight: 500; opacity: 0.75; font-size: 13px; }
-.pill small:empty { display: none; }
 
 .cmd {
   display: inline-flex;
@@ -143,24 +141,9 @@ code, kbd, pre { font-family: var(--mono); }
 .glow-b { width: 700px; height: 500px; top: 520px; left: 50%; translate: -50% 0; background: radial-gradient(closest-side, rgba(110, 90, 255, 0.22), transparent); animation: breathe 11s ease-in-out infinite alternate-reverse; }
 @keyframes breathe { from { transform: scale(1) translateY(0); opacity: 0.8; } to { transform: scale(1.12) translateY(20px); opacity: 1; } }
 
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 14px 6px 6px;
-  border-radius: 999px;
-  border: 1px solid var(--line-2);
-  background: rgba(255, 255, 255, 0.04);
-  text-decoration: none;
-  font-size: 14px;
-  color: var(--muted);
-  transition: border-color 0.2s, color 0.2s;
-}
-.badge:hover { border-color: rgba(140, 200, 255, 0.4); color: var(--ink); }
-.badge-new { white-space: nowrap; padding: 3px 10px; border-radius: 999px; background: rgba(61, 139, 255, 0.2); color: var(--sky); font-weight: 600; font-size: 12px; }
 
 .hero-title {
-  margin: 28px 0 0;
+  margin: 0;
   font-size: clamp(44px, 8.4vw, 108px);
   line-height: 0.98;
   letter-spacing: -0.045em;
@@ -406,7 +389,6 @@ h3 { margin: 0 0 8px; font-size: 20px; letter-spacing: -0.02em; font-weight: 650
 .card:hover::before { opacity: 1; }
 .card p { margin: 0; color: var(--muted); font-size: 16px; }
 .card a { color: var(--sky); }
-.tag { display: inline-block; vertical-align: 3px; margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 650; letter-spacing: 0.03em; background: rgba(61, 139, 255, 0.22); color: var(--sky); }
 
 .grid-ways { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 1080px; margin: 0 auto; }
 .art { display: flex; align-items: center; justify-content: center; gap: 10px; height: 170px; margin: -6px -6px 22px; border-radius: 16px; background: radial-gradient(80% 120% at 50% 100%, rgba(61, 139, 255, 0.14), transparent 70%), rgba(255, 255, 255, 0.02); border: 1px solid var(--line); }
@@ -541,9 +523,10 @@ h3 { margin: 0 0 8px; font-size: 20px; letter-spacing: -0.02em; font-weight: 650
   .art-arrows .key { min-width: 40px; height: 40px; }
   .pad { width: 180px; height: 116px; }
   .nav .icon-link { display: none; }
+  .nav { gap: 10px; }
+  .nav-end { gap: 8px; }
   .cmd code { font-size: 11.5px; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
   .cmd { max-width: 100%; padding-left: 14px; gap: 8px; }
-  .badge { font-size: 13px; text-align: left; }
   .install-card { padding: 56px 20px 32px; }
   .compare, .ways, .bento-section, .install, .faq { padding: 84px 16px; }
   .hud { gap: 10px; padding: 12px; }
@@ -586,9 +569,8 @@ body { transition: background-color 0.4s, color 0.4s; }
 [data-theme="light"] .glow-a { background: radial-gradient(closest-side, rgba(61, 139, 255, 0.28), transparent); }
 [data-theme="light"] .glow-b { background: radial-gradient(closest-side, rgba(140, 110, 255, 0.16), transparent); }
 [data-theme="light"] .grad { background-image: linear-gradient(100deg, #0b1020 0%, #1f4fb8 50%, #3d8bff 100%); }
-[data-theme="light"] .badge, [data-theme="light"] .cmd, [data-theme="light"] .seg { background: var(--surface); box-shadow: 0 1px 2px rgba(15, 25, 50, 0.06); }
+[data-theme="light"] .cmd, [data-theme="light"] .seg { background: var(--surface); box-shadow: 0 1px 2px rgba(15, 25, 50, 0.06); }
 [data-theme="light"] .cmd:hover { background: #fff; border-color: var(--line-2); }
-[data-theme="light"] .badge-new, [data-theme="light"] .tag { background: rgba(61, 139, 255, 0.14); }
 [data-theme="light"] .seg button.on { color: #0b1020; }
 [data-theme="light"] .seg-thumb { background: #fff; box-shadow: 0 0 0 1px var(--line-2), 0 2px 6px rgba(15, 25, 50, 0.12); }
 [data-theme="light"] .mac { background: linear-gradient(180deg, #e4e6eb, #c3c7cf); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08) inset, 0 50px 120px -40px rgba(15, 25, 50, 0.45), 0 30px 80px -40px rgba(61, 139, 255, 0.4); }

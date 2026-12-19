@@ -101,7 +101,6 @@ async function setupLatestRelease() {
     const dmg = release.assets?.find((asset) => asset.name.endsWith(".dmg"));
     if (!dmg) return;
     $$("[data-dmg]").forEach((link) => { link.href = dmg.browser_download_url; });
-    $$("[data-version]").forEach((label) => { label.textContent = release.tag_name; });
   } catch {
     return;
   }
