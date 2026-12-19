@@ -215,18 +215,18 @@
   <div class="grid-ways">
     <article class="card" data-reveal style="--d:0">
       <div class="art art-arrows" aria-hidden="true">
-        <span class="key wide">⌃</span><span class="key k-left">←</span><span class="key k-right">→</span>
+        <span class="key wide">⌃⌥</span><span class="key k-left">←</span><span class="key k-right">→</span>
       </div>
       <h3>Arrow keys</h3>
-      <p>⌃ ← and ⌃ → move one Space left or right. Prefer another combination? Use ⌃⌥, ⌃⌘, ⌥⌘ or ⌃⇧ instead.</p>
+      <p>⌃⌥ ← and ⌃⌥ → move one Space left or right. Prefer another combination? Use ⌃⌘, ⌥⌘ or ⌃⇧ instead.</p>
     </article>
 
     <article class="card" data-reveal style="--d:1">
       <div class="art art-numbers" aria-hidden="true">
-        <span class="key wide">⌃</span><span class="key">1</span><span class="key">2</span><span class="key">3</span><span class="key">4</span><span class="key dim">…</span><span class="key">9</span>
+        <span class="key wide">⌃⌥</span><span class="key">1</span><span class="key">2</span><span class="key">3</span><span class="key">4</span><span class="key dim">…</span><span class="key">9</span>
       </div>
       <h3>Number keys</h3>
-      <p>⌃ 1 to ⌃ 9 go straight to that Space, however far away it is. Turn them on in Settings.</p>
+      <p>⌃⌥ 1 to ⌃⌥ 9 go straight to that Space, however far away it is. Turn them on in Settings.</p>
     </article>
 
     <article class="card" data-reveal style="--d:2">
@@ -245,7 +245,7 @@
         </div>
       </div>
       <h3>App switching</h3>
-      <p>Pick an app on another Space with ⌘ Tab, the Dock or any app switcher, and Leap jumps straight to it.</p>
+      <p>Pick an app on another Space with ⌘ Tab, the Dock or any app switcher, and Leap jumps straight to it. Turn off "switch to a Space with open windows" in Desktop &amp; Dock to use it.</p>
     </article>
   </div>
 </section>
@@ -283,7 +283,7 @@
         <div class="set-row"><span>Number keys</span><i class="sw"></i></div>
         <div class="set-row"><span>Three-finger swipe</span><i class="sw on"></i></div>
         <div class="set-row"><span>Jump to an app's Space</span><i class="sw on"></i></div>
-        <div class="set-row"><span>Shortcut keys</span><span class="pop">⌃ Control</span></div>
+        <div class="set-row"><span>Shortcut keys</span><span class="pop">⌃⌥ Control-Option</span></div>
       </div>
       <h3>Make it yours</h3>
       <p>Turn each way of switching on or off, choose your modifier keys and start Leap at login.</p>
@@ -291,14 +291,14 @@
 
     <article class="card b-restore" data-reveal style="--d:2">
       <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.34-5.66M4 4v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <h3>Leaves macOS as it found it</h3>
-      <p>Leap takes over the matching macOS shortcuts only while it runs. Pause or quit it and everything is back. Your saved settings are never changed.</p>
+      <h3>Never touches your settings</h3>
+      <p>Leap only reads macOS settings and never changes them. The macOS ⌃ shortcuts keep working: Leap uses its own.</p>
     </article>
 
     <article class="card b-watchdog" data-reveal style="--d:3">
       <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <h3>Safe even if it crashes</h3>
-      <p>A tiny watchdog restores your Mac's behavior if Leap ever stops unexpectedly.</p>
+      <h3>Nothing to undo</h3>
+      <p>Since Leap changes nothing in macOS, quitting it, or even a crash, leaves your Mac exactly as it was.</p>
     </article>
 
     <article class="card b-update" data-reveal style="--d:4">
@@ -336,7 +336,7 @@
     <ol class="steps">
       <li><b>Open Leap.</b> Leap is not notarized by Apple yet, so macOS says it cannot verify the app. Close the message.</li>
       <li><b>Allow it once.</b> In System Settings → Privacy &amp; Security, click Open Anyway next to the Leap message.</li>
-      <li><b>Turn on Accessibility.</b> Click Allow Accessibility… in the welcome window and turn on Leap. It restarts and starts working.</li>
+      <li><b>Turn on Accessibility.</b> Click Allow Accessibility… in the welcome window and turn on Leap. It starts working right away.</li>
     </ol>
   </div>
 </section>
@@ -353,11 +353,11 @@
     </details>
     <details>
       <summary>Why does Leap need Accessibility access?</summary>
-      <p>To notice your shortcuts and trackpad swipes and to perform the switch for you. Until you allow it, Leap changes nothing and your macOS shortcuts keep working as usual.</p>
+      <p>To notice your shortcuts and trackpad swipes and to perform the switch for you. Until you allow it, Leap does nothing.</p>
     </details>
     <details>
       <summary>Does Leap change my Mac's settings?</summary>
-      <p>No. While it runs, Leap takes over the matching ⌃ shortcuts and the "switch to a Space with open windows" behavior for the current session only. When you pause or quit Leap, or if it stops unexpectedly, everything goes back to how you set it.</p>
+      <p>No. Leap only reads macOS settings and never changes them, not even temporarily. It uses its own shortcuts (⌃⌥ by default), so the macOS ⌃ shortcuts keep working. For instant app switching, you turn off "switch to a Space with open windows" yourself in System Settings → Desktop &amp; Dock; Leap shows you where.</p>
     </details>
     <details>
       <summary>Does it work with full-screen apps?</summary>
