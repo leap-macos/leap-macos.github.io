@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leap — Instant switching for macOS</title>
+<meta name="description" content="Leap switches Spaces on your Mac instantly, with the keyboard, a three-finger swipe or any app switcher. Free and open source.">
+<meta name="theme-color" content="#06080d">
+<script>(()=>{const c=localStorage.getItem("theme");const t=c==="light"||c==="dark"?c:(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");document.documentElement.dataset.theme=t;})();</script>
+<meta property="og:title" content="Leap — Instant switching for macOS">
+<meta property="og:description" content="Switch Spaces on your Mac instantly. No slide, no wait.">
+<meta property="og:image" content="https://leap-macos.github.io/img/icon-512.png">
+<link rel="icon" type="image/png" href="img/favicon-dark.png" data-favicon>
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top"><img src="img/icon-192-dark.png" data-icon="192" alt="" width="28" height="28"><span>Leap</span></a>
+  <nav class="nav-links" aria-label="Sections">
+    <a href="#demo">Demo</a>
+    <a href="#ways">Features</a>
+    <a href="#install">Install</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav-end">
+    <div class="theme" role="radiogroup" aria-label="Theme">
+      <button type="button" role="radio" data-theme-choice="system" aria-label="Match your system" title="Match your system"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M5.5 14h5M8 11.5V14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+      <button type="button" role="radio" data-theme-choice="light" aria-label="Light" title="Light"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3.05 3.05l1.13 1.13M11.82 11.82l1.13 1.13M3.05 12.95l1.13-1.13M11.82 4.18l1.13-1.13" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
+      <button type="button" role="radio" data-theme-choice="dark" aria-label="Dark" title="Dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A5.8 5.8 0 0 1 6.4 2.5a5.8 5.8 0 1 0 7.1 7.1Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></button>
+    </div>
+    <a class="icon-link" href="https://github.com/leap-macos/leap" aria-label="Leap on GitHub">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+    </a>
+    <a class="pill pill-small" href="#install">Download</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="glow glow-a" aria-hidden="true"></div>
+  <div class="glow glow-b" aria-hidden="true"></div>
+
+  <a class="badge enter" style="--d:0" href="#ways">
+    <span class="badge-new">New in 0.5</span>
+    <span>Jump to apps on other Spaces, instantly</span>
+    <span aria-hidden="true">→</span>
+  </a>
+
+  <h1 class="hero-title enter" style="--d:1">Leap between Spaces.<br><span class="grad">Skip the slide.</span></h1>
+
+  <p class="hero-sub enter" style="--d:2">Every time you switch Spaces, macOS plays its slide animation. Leap gets you there instantly, with your keyboard, your trackpad or any app switcher.</p>
+
+  <div class="hero-cta enter" style="--d:3">
+    <a class="pill pill-big" data-dmg href="https://github.com/leap-macos/leap/releases/latest">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 2a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42L9 11.6V3a1 1 0 0 1 1-1ZM4 16a1 1 0 1 0 0 2h12a1 1 0 1 0 0-2H4Z"/></svg>
+      <span>Download for Mac</span>
+      <small data-version></small>
+    </a>
+    <button class="cmd" type="button" data-copy="brew install --cask leap-macos/tap/leap">
+      <span class="cmd-prompt">$</span>
+      <code>brew install --cask leap-macos/tap/leap</code>
+      <span class="cmd-copy" data-copy-label>Copy</span>
+    </button>
+  </div>
+
+  <p class="hero-meta enter" style="--d:4">Free and open source · Apple Silicon · macOS 26.6 or later</p>
+
+  <div class="stage enter" style="--d:5" id="demo">
+    <div class="mac" data-desktop tabindex="0" aria-label="Interactive Mac demo. Use the left and right arrow keys or 1, 2 and 3 to switch Spaces.">
+      <div class="screen">
+        <div class="menubar">
+          <div class="mb-left">
+            <span class="mb-logo" aria-hidden="true"></span>
+            <b data-app-name>Browser</b>
+            <span>File</span><span>Edit</span><span>View</span><span class="mb-hide">Window</span><span class="mb-hide">Help</span>
+          </div>
+          <div class="mb-right">
+            <span class="mb-leap" title="Leap">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><polyline points="3,1.5 13,3.5 3,5.5 13,7.5 3,9.5 13,11.5 3,13.5 13,15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <b data-space-number>1</b>
+            </span>
+            <span class="mb-hide" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5 14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <span data-clock>Fri 9:41</span>
+          </div>
+        </div>
+
+        <div class="spaces">
+          <div class="track" data-track>
+            <div class="space space-1">
+              <div class="win win-browser">
+                <div class="win-bar">
+                  <i class="tl r"></i><i class="tl y"></i><i class="tl g"></i>
+                  <span class="url">leap-macos.github.io</span>
+                </div>
+                <div class="page">
+                  <div class="page-hero"><span></span><span></span><span></span></div>
+                  <div class="page-cols"><i></i><i></i><i></i></div>
+                  <div class="page-lines"><i></i><i></i><i></i></div>
+                </div>
+              </div>
+              <div class="widget">
+                <b>Friday</b>
+                <span>19</span>
+                <small>No events today</small>
+              </div>
+            </div>
+
+            <div class="space space-2">
+              <div class="win win-term">
+                <div class="win-bar dark">
+                  <i class="tl r"></i><i class="tl y"></i><i class="tl g"></i>
+                  <span class="win-title">~ — zsh</span>
+                </div>
+                <pre class="term"><span class="p">$</span> brew install --cask leap-macos/tap/leap
+<span class="m">==&gt;</span> Downloading Leap
+<span class="m">==&gt;</span> Installing Cask <b>leap</b>
+<span class="m">==&gt;</span> Moving App 'Leap.app' to '/Applications/Leap.app'
+<span class="ok">🍺  leap was successfully installed!</span>
+<span class="p">$</span> <span class="caret"></span></pre>
+              </div>
+            </div>
+
+            <div class="space space-3">
+              <div class="editor">
+                <div class="ed-side">
+                  <b>leap</b>
+                  <span>Sources</span>
+                  <span class="ind">App</span>
+                  <span class="ind">Switching</span>
+                  <span class="ind sel">SpaceNavigator.swift</span>
+                  <span class="ind">System</span>
+                  <span class="ind">UI</span>
+                </div>
+                <pre class="code"><span class="k">enum</span> <span class="t">SpaceNavigator</span> {
+    <span class="k">static func</span> <span class="f">move</span>(right: <span class="t">Bool</span>) {
+        <span class="k">guard let</span> layout = <span class="t">SystemSpaces</span>.<span class="f">currentLayout</span>() <span class="k">else</span> {
+            <span class="t">DockGesture</span>.<span class="f">post</span>(right: right)
+            <span class="k">return</span>
+        }
+        <span class="k">let</span> start = layout.activeIndex
+        <span class="f">go</span>(to: start + (right ? <span class="n">1</span> : <span class="n">-1</span>), on: layout)
+    }
+}</pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dock" aria-hidden="true">
+          <span class="app app-browser" data-dock="0"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="3.6" ry="8" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M4 12h16" stroke="#fff" stroke-width="1.4"/></svg></span>
+          <span class="app app-term" data-dock="1"><svg viewBox="0 0 24 24"><path d="M6 8l4 4-4 4M12 16h6" fill="none" stroke="#e8e8e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="app app-editor" data-dock="2"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="app app-notes"><svg viewBox="0 0 24 24"><path d="M7 9h10M7 13h10M7 17h6" stroke="#6b5200" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+          <span class="app app-music"><svg viewBox="0 0 24 24"><path d="M10 17V7l8-2v10" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/><circle cx="8" cy="17" r="2" fill="#fff"/><circle cx="16" cy="15" r="2" fill="#fff"/></svg></span>
+          <span class="dock-sep"></span>
+          <span class="app app-leap"><img src="img/icon-192-dark.png" data-icon="192" alt=""></span>
+        </div>
+
+        <div class="overlay keys" data-keys aria-hidden="true"></div>
+        <div class="overlay switcher" data-switcher aria-hidden="true">
+          <span class="app app-browser"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-width="1.6"/><ellipse cx="12" cy="12" rx="3.6" ry="8" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M4 12h16" stroke="#fff" stroke-width="1.4"/></svg></span>
+          <span class="app app-term"><svg viewBox="0 0 24 24"><path d="M6 8l4 4-4 4M12 16h6" fill="none" stroke="#e8e8e8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="app app-editor"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="app app-notes"><svg viewBox="0 0 24 24"><path d="M7 9h10M7 13h10M7 17h6" stroke="#6b5200" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        </div>
+        <div class="overlay swipe" data-swipe aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </div>
+
+    <div class="stage-controls">
+      <div class="seg" role="group" aria-label="Switching style">
+        <button type="button" class="on" data-mode="leap">With Leap</button>
+        <button type="button" data-mode="mac">macOS default</button>
+        <span class="seg-thumb" aria-hidden="true"></span>
+      </div>
+      <p class="stage-hint">Try it: press <kbd>←</kbd> <kbd>→</kbd> or <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></p>
+    </div>
+  </div>
+</section>
+
+<section class="compare" aria-labelledby="compare-title">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">The difference</p>
+    <h2 id="compare-title">Same switch.<br>None of the waiting.</h2>
+    <p class="lede">You switch Spaces dozens of times an hour. Each time, macOS makes you watch the slide before you can work again. Leap lands you there as soon as you ask.</p>
+  </div>
+
+  <div class="duel" data-duel>
+    <figure class="duel-side" data-reveal style="--d:0">
+      <div class="mini" data-mini="mac"><div class="mini-track"><i class="m1"><b></b></i><i class="m2"><b></b></i><i class="m3"><b></b></i></div></div>
+      <figcaption>
+        <span class="duel-label">macOS</span>
+        <span class="duel-time"><b>≈ 280</b> ms</span>
+        <span class="meter"><i data-meter="mac"></i></span>
+      </figcaption>
+    </figure>
+    <figure class="duel-side leap" data-reveal style="--d:1">
+      <div class="mini" data-mini="leap"><div class="mini-track"><i class="m1"><b></b></i><i class="m2"><b></b></i><i class="m3"><b></b></i></div></div>
+      <figcaption>
+        <span class="duel-label">With Leap</span>
+        <span class="duel-time"><b>≈ 40</b> ms</span>
+        <span class="meter"><i data-meter="leap"></i></span>
+      </figcaption>
+    </figure>
+  </div>
+  <p class="footnote" data-reveal>Time until the new Space is active when switching to an app on another Space, measured on an Apple Silicon MacBook with Leap 0.5.</p>
+</section>
+
+<section class="ways" id="ways" aria-labelledby="ways-title">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Features</p>
+    <h2 id="ways-title">Every way you move.<br>All of them instant.</h2>
+  </div>
+
+  <div class="grid-ways">
+    <article class="card" data-reveal style="--d:0">
+      <div class="art art-arrows" aria-hidden="true">
+        <span class="key wide">⌃</span><span class="key k-left">←</span><span class="key k-right">→</span>
+      </div>
+      <h3>Arrow keys</h3>
+      <p>⌃ ← and ⌃ → move one Space left or right. Prefer another combination? Use ⌃⌥, ⌃⌘, ⌥⌘ or ⌃⇧ instead.</p>
+    </article>
+
+    <article class="card" data-reveal style="--d:1">
+      <div class="art art-numbers" aria-hidden="true">
+        <span class="key wide">⌃</span><span class="key">1</span><span class="key">2</span><span class="key">3</span><span class="key">4</span><span class="key dim">…</span><span class="key">9</span>
+      </div>
+      <h3>Number keys</h3>
+      <p>⌃ 1 to ⌃ 9 go straight to that Space, however far away it is. Turn them on in Settings.</p>
+    </article>
+
+    <article class="card" data-reveal style="--d:2">
+      <div class="art art-swipe" aria-hidden="true">
+        <div class="pad"><i></i><i></i><i></i></div>
+      </div>
+      <h3>Three-finger swipe</h3>
+      <p>Swipe sideways on the trackpad and you are there. Mission Control and App Exposé keep working as usual.</p>
+    </article>
+
+    <article class="card" data-reveal style="--d:3">
+      <div class="art art-apps" aria-hidden="true">
+        <div class="hud">
+          <span class="app app-browser"></span><span class="app app-term"></span><span class="app app-editor"></span><span class="app app-notes"></span>
+          <i class="hud-sel"></i>
+        </div>
+      </div>
+      <h3>App switching <span class="tag">New</span></h3>
+      <p>Pick an app on another Space with ⌘ Tab, the Dock or any app switcher, and Leap jumps straight to it.</p>
+    </article>
+  </div>
+</section>
+
+<section class="bento-section" aria-labelledby="bento-title">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">Built with care</p>
+    <h2 id="bento-title">Quiet while it works.<br>Tidy when it leaves.</h2>
+  </div>
+
+  <div class="bento">
+    <article class="card b-menu" data-reveal style="--d:0">
+      <div class="menu-mock" aria-hidden="true">
+        <div class="menu-strip">
+          <span class="mb-leap on"><svg viewBox="0 0 16 16"><polyline points="3,1.5 13,3.5 3,5.5 13,7.5 3,9.5 13,11.5 3,13.5 13,15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>2</b></span>
+          <span>Fri 9:41</span>
+        </div>
+        <div class="menu-pop">
+          <span class="muted">Space 2 of 3</span>
+          <hr>
+          <span>Pause Leap</span>
+          <span>Settings… <kbd>⌘,</kbd></span>
+          <span>Check for Updates…</span>
+          <hr>
+          <span>Quit Leap <kbd>⌘Q</kbd></span>
+        </div>
+      </div>
+      <h3>Lives in the menu bar</h3>
+      <p>A small spring shows which Space you are on. Hide it if you like: Leap keeps working.</p>
+    </article>
+
+    <article class="card b-settings" data-reveal style="--d:1">
+      <div class="settings-mock" aria-hidden="true">
+        <div class="set-row"><span>Arrow keys</span><i class="sw on"></i></div>
+        <div class="set-row"><span>Number keys</span><i class="sw"></i></div>
+        <div class="set-row"><span>Three-finger swipe</span><i class="sw on"></i></div>
+        <div class="set-row"><span>Jump to an app's Space</span><i class="sw on"></i></div>
+        <div class="set-row"><span>Shortcut keys</span><span class="pop">⌃ Control</span></div>
+      </div>
+      <h3>Make it yours</h3>
+      <p>Turn each way of switching on or off, choose your modifier keys and start Leap at login.</p>
+    </article>
+
+    <article class="card b-restore" data-reveal style="--d:2">
+      <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.34-5.66M4 4v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Leaves macOS as it found it</h3>
+      <p>Leap takes over the matching macOS shortcuts only while it runs. Pause or quit it and everything is back. Your saved settings are never changed.</p>
+    </article>
+
+    <article class="card b-watchdog" data-reveal style="--d:3">
+      <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Safe even if it crashes</h3>
+      <p>A tiny watchdog restores your Mac's behavior if Leap ever stops unexpectedly.</p>
+    </article>
+
+    <article class="card b-update" data-reveal style="--d:4">
+      <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Updates itself</h3>
+      <p>Leap checks once a day, installs updates and restarts in about a second.</p>
+    </article>
+
+    <article class="card b-open" data-reveal style="--d:5">
+      <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h3>Free and open source</h3>
+      <p>MIT licensed. Read the code, report an issue or send a fix <a href="https://github.com/leap-macos/leap">on GitHub</a>.</p>
+    </article>
+  </div>
+</section>
+
+<section class="install" id="install" aria-labelledby="install-title">
+  <div class="install-card" data-reveal>
+    <img class="install-icon" src="img/icon-512-dark.png" data-icon="512" alt="Leap app icon" width="132" height="132">
+    <h2 id="install-title">Get Leap.</h2>
+    <p class="lede">Free for Apple Silicon Macs running macOS 26.6 or later.</p>
+
+    <div class="install-actions">
+      <a class="pill pill-big" data-dmg href="https://github.com/leap-macos/leap/releases/latest">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M10 2a1 1 0 0 1 1 1v8.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42L9 11.6V3a1 1 0 0 1 1-1ZM4 16a1 1 0 1 0 0 2h12a1 1 0 1 0 0-2H4Z"/></svg>
+        <span>Download DMG</span>
+        <small data-version></small>
+      </a>
+      <button class="cmd" type="button" data-copy="brew install --cask leap-macos/tap/leap">
+        <span class="cmd-prompt">$</span>
+        <code>brew install --cask leap-macos/tap/leap</code>
+        <span class="cmd-copy" data-copy-label>Copy</span>
+      </button>
+    </div>
+
+    <ol class="steps">
+      <li><b>Open Leap.</b> Leap is not notarized by Apple yet, so macOS says it cannot verify the app. Close the message.</li>
+      <li><b>Allow it once.</b> In System Settings → Privacy &amp; Security, click Open Anyway next to the Leap message.</li>
+      <li><b>Turn on Accessibility.</b> Click Allow Accessibility… in the welcome window and turn on Leap. It restarts and starts working.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow">FAQ</p>
+    <h2 id="faq-title">Questions.</h2>
+  </div>
+  <div class="faq-list" data-reveal>
+    <details>
+      <summary>Is Leap free?</summary>
+      <p>Yes. Leap is free and open source under the MIT license.</p>
+    </details>
+    <details>
+      <summary>Why does Leap need Accessibility access?</summary>
+      <p>To notice your shortcuts and trackpad swipes and to perform the switch for you. Until you allow it, Leap changes nothing and your macOS shortcuts keep working as usual.</p>
+    </details>
+    <details>
+      <summary>Does Leap change my Mac's settings?</summary>
+      <p>No. While it runs, Leap takes over the matching ⌃ shortcuts and the "switch to a Space with open windows" behavior for the current session only. When you pause or quit Leap, or if it stops unexpectedly, everything goes back to how you set it.</p>
+    </details>
+    <details>
+      <summary>Does it work with full-screen apps?</summary>
+      <p>Yes. Full-screen apps live in their own Spaces, and Leap switches to them just as instantly.</p>
+    </details>
+    <details>
+      <summary>Does it support Intel Macs?</summary>
+      <p>No. Leap needs an Apple Silicon Mac with macOS 26.6 or later.</p>
+    </details>
+    <details>
+      <summary>How do I update it?</summary>
+      <p>Leap updates itself once a day. You can also choose Check for Updates… from its menu bar icon, or run <code>brew upgrade --cask leap</code>.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <img src="img/icon-192-dark.png" data-icon="192" alt="" width="36" height="36">
+    <div><b>Leap</b><span>Instant switching for macOS.</span></div>
+  </div>
+  <nav class="foot-links" aria-label="Project">
+    <a href="https://github.com/leap-macos/leap">GitHub</a>
+    <a href="https://github.com/leap-macos/leap/releases">Releases</a>
+    <a href="https://github.com/leap-macos/leap/issues">Report an issue</a>
+    <a href="https://github.com/leap-macos/leap/blob/main/LICENSE">MIT License</a>
+  </nav>
+  <p class="foot-note">Leap is not affiliated with Apple. Mac and macOS are trademarks of Apple Inc.</p>
+</footer>
+</body>
+</html>
