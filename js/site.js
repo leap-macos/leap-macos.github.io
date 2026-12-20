@@ -132,6 +132,10 @@ class Desktop {
     this.labelTimer = null;
   }
 
+  get modifier() {
+    return this.mode === "mac" ? "⌃" : "⌃⌥";
+  }
+
   go(target) {
     const index = Math.max(0, Math.min(SPACES.length - 1, target));
     if (index === this.index) return false;
@@ -247,7 +251,7 @@ function setupDesktop() {
       $$("button", segment).forEach((other) => other.classList.toggle("on", other === button));
       desktop.mode = button.dataset.mode;
       placeThumb();
-      userAction(() => desktop.press(["⌃⌥", desktop.index < SPACES.length - 1 ? "→" : "←"], desktop.index < SPACES.length - 1 ? desktop.index + 1 : desktop.index - 1));
+      userAction(() => desktop.press([desktop.modifier, desktop.index < SPACES.length - 1 ? "→" : "←"], desktop.index < SPACES.length - 1 ? desktop.index + 1 : desktop.index - 1));
     });
   }
   placeThumb();
@@ -258,12 +262,12 @@ function setupDesktop() {
   new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }, { threshold: 0.3 }).observe(root);
 
   const script = [
-    () => desktop.press(["⌃⌥", "→"], 1),
-    () => desktop.press(["⌃⌥", "→"], 2),
-    () => desktop.press(["⌃⌥", "1"], 0),
+    () => desktop.press([desktop.modifier, "→"], 1),
+    () => desktop.press([desktop.modifier, "→"], 2),
+    () => desktop.press([desktop.modifier, "1"], 0),
     () => desktop.swipeTo(true),
     () => desktop.switchApp(2),
-    () => desktop.press(["⌃⌥", "←"], 1),
+    () => desktop.press([desktop.modifier, "←"], 1),
     () => desktop.switchApp(0),
   ];
 
